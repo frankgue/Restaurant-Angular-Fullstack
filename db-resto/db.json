@@ -1,0 +1,40 @@
+{
+  "posts": [
+    {
+      "id": "NNaNNaN2NaNNaNNaN",
+      "name": "Frank GUEKENG",
+      "email": "frankcabrel@yahoo.fr",
+      "mobile": "0698723544",
+      "address": "Ndogbong 10ieme",
+      "services": "Risoto"
+    },
+    {
+      "id": "NaN5676NaNNaN5NaN0",
+      "name": "Cabrel KUETI",
+      "email": "frankcabrel@yahoo.fr",
+      "mobile": "237698723544",
+      "address": "Ndogbong",
+      "services": "Dakere"
+    }
+  ],
+  "signup": [
+    {
+      "id": "83ef",
+      "name": "Frank Cabrel GUEKENG KUETI",
+      "email": "frankcabrel@yahoo.fr",
+      "mobile": "0698723544",
+      "password": "123456"
+    },
+    {
+      "id": "f125",
+      "name": "Frank  GUEKENG ",
+      "email": "frankguekeng@gmail.co",
+      "mobile": "237698723544",
+      "password": "123456"
+    }
+  ],
+  "comments": [],
+  "profile": {
+    "name": "GKFCSolution"
+  }
+}
